@@ -1,4 +1,4 @@
-# desd_project_mqtt
+# iot-home-automation-mqtt
 IoT-based Home Automation System using MQTT for Remote Monitoring, Security, and Environmental Sensing
 
 ## Overview
